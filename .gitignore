@@ -1,0 +1,17 @@
+# Dependencies and builds
+node_modules/
+web/dist/
+
+# Local database (recreated with demo data on first run)
+api/data/*.sqlite
+api/data/*.sqlite-wal
+api/data/*.sqlite-shm
+
+# Local settings and logs
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
